@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+/* small custom gradient for card top border */
+.course-top {
+  background: linear-gradient(90deg, #6a5cff, #8e4bff);
+}
